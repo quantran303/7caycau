@@ -1,0 +1,61 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="halo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(450 310) rotate(90) scale(280 360)">
+      <stop stop-color="#2F7B7A" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#2F7B7A" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="900" height="620" rx="36" fill="#F8F3EA"/>
+  <rect x="42" y="42" width="816" height="536" rx="28" fill="url(#halo)" stroke="#17324A" stroke-opacity="0.08"/>
+
+  <g stroke="#B78131" stroke-width="10" stroke-linecap="round">
+    <path d="M188 184C260 140 322 126 390 122"/>
+    <path d="M188 252C260 238 324 222 392 212"/>
+    <path d="M188 334C267 372 329 398 399 418"/>
+    <path d="M450 174V366"/>
+    <path d="M510 122C596 120 665 143 716 198"/>
+    <path d="M510 210C597 220 664 244 716 292"/>
+    <path d="M510 420C598 398 666 388 718 388"/>
+  </g>
+
+  <g fill="#2F7B7A" stroke="#F8F3EA" stroke-width="10">
+    <circle cx="148" cy="256" r="52"/>
+    <circle cx="450" cy="164" r="52"/>
+    <circle cx="450" cy="420" r="52"/>
+    <circle cx="752" cy="292" r="52"/>
+  </g>
+
+  <g fill="#F8F3EA" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="700" text-anchor="middle">
+    <text x="148" y="266">A</text>
+    <text x="450" y="174">B</text>
+    <text x="450" y="430">C</text>
+    <text x="752" y="302">D</text>
+  </g>
+
+  <g fill="#17324A" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="500">
+    <text x="76" y="356">A = bờ bắc</text>
+    <text x="378" y="94">B = Kneiphof</text>
+    <text x="392" y="510">C = Lomse</text>
+    <text x="694" y="380">D = bờ nam</text>
+  </g>
+
+  <g fill="#8C5B15" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700">
+    <text x="286" y="144">1</text>
+    <text x="286" y="244">2</text>
+    <text x="288" y="384">3</text>
+    <text x="468" y="300">4</text>
+    <text x="626" y="134">5</text>
+    <text x="626" y="235">6</text>
+    <text x="628" y="406">7</text>
+  </g>
+
+  <g fill="#17324A" font-family="Space Grotesk, sans-serif" font-size="20">
+    <text x="104" y="184">deg(A) = 3</text>
+    <text x="520" y="98">deg(B) = 5</text>
+    <text x="520" y="500">deg(C) = 3</text>
+    <text x="684" y="230">deg(D) = 3</text>
+  </g>
+
+  <text x="52" y="76" fill="#B78131" font-family="Space Grotesk, sans-serif" font-size="20" letter-spacing="4">ĐỒ THỊ HÓA BÀI TOÁN</text>
+</svg>

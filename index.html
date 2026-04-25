@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Landing page giới thiệu bài toán 7 cây cầu ở Königsberg của Euler, với bối cảnh lịch sử, mô hình đồ thị và kết luận toán học chính xác."
+  >
+  <title>7 Cây Cầu Ở Königsberg</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#hero">Euler / Königsberg</a>
+      <nav class="topnav" aria-label="Điều hướng chính">
+        <a href="#story">Câu chuyện</a>
+        <a href="#model">Mô hình hóa</a>
+        <a href="#logic">Kết luận</a>
+        <a href="#legacy">Di sản</a>
+        <a href="#sources">Nguồn</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Một bài toán tưởng như chỉ để đi dạo</p>
+          <h1>7 cây cầu ở Königsberg</h1>
+          <p class="lede">
+            Từ câu hỏi “liệu có thể đi qua cả 7 cây cầu, mỗi cầu đúng một lần hay không?”, Leonhard
+            Euler đã mở ra một cách nhìn hoàn toàn mới: bỏ qua hình dạng bản đồ, chỉ giữ lại cấu trúc
+            kết nối. Đó là một trong những điểm khởi đầu nổi tiếng nhất của graph theory.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#model">Xem cách Euler mô hình hóa</a>
+            <a class="button button-secondary" href="#sources">Đối chiếu nguồn</a>
+          </div>
+
+          <div class="facts-strip">
+            <article class="fact-pill">
+              <span class="fact-number">7</span>
+              <span class="fact-text">cây cầu</span>
+            </article>
+            <article class="fact-pill">
+              <span class="fact-number">4</span>
+              <span class="fact-text">vùng đất</span>
+            </article>
+            <article class="fact-pill">
+              <span class="fact-number">1735</span>
+              <span class="fact-text">năm Euler giải bài toán</span>
+            </article>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <div class="hero-card">
+            <span class="label">Thông tin nhanh</span>
+            <strong>Königsberg</strong>
+            <p>
+              Bài toán diễn ra tại thành phố Königsberg của Phổ cũ, nay là Kaliningrad, Nga, quanh
+              sông Pregel (Pregolya).
+            </p>
+          </div>
+
+          <div class="hero-card">
+            <span class="label">Bản chất bài toán</span>
+            <strong>Mỗi cầu đúng một lần</strong>
+            <p>
+              Đây là bài toán về đường đi qua các cạnh, không phải về khoảng cách ngắn nhất hay hình
+              dạng thực tế của con sông.
+            </p>
+          </div>
+
+          <div class="hero-card accent-card">
+            <span class="label">Kết luận của Euler</span>
+            <strong>Không tồn tại hành trình như vậy</strong>
+            <p>
+              Khi trừu tượng hóa thành đồ thị, hệ này có 4 đỉnh bậc lẻ. Vì thế không có đường đi Euler.
+            </p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="story section-grid" id="story">
+        <div class="section-copy reveal">
+          <p class="section-tag">01 / Câu chuyện</p>
+          <h2>Một bài toán nổi lên từ những cuộc dạo bộ bên sông Pregel</h2>
+          <p>
+            Theo mô tả kinh điển, thành phố Königsberg có hai bờ sông và hai vùng đất ở giữa dòng,
+            được nối với nhau bởi tổng cộng 7 cây cầu. Câu hỏi dân gian đặt ra là: có thể bắt đầu từ
+            một điểm bất kỳ, đi qua mỗi cây cầu đúng một lần, rồi kết thúc ở đâu đó trong thành phố hay không?
+          </p>
+          <p>
+            Điều làm Euler trở nên đặc biệt không phải chỉ là ông trả lời “không thể”, mà là cách ông
+            thay đổi chính câu hỏi. Ông bỏ qua độ dài cầu, khoảng cách, hình dạng đường bờ và chỉ giữ
+            lại việc vùng đất nào nối với vùng đất nào. Đây là bước chuyển rất quan trọng từ hình học
+            trực quan sang cấu trúc liên kết.
+          </p>
+        </div>
+
+        <div class="info-stack reveal">
+          <article class="info-card">
+            <span class="info-title">Địa danh lịch sử</span>
+            <p>Königsberg thuộc Phổ cũ; ngày nay khu vực này là Kaliningrad của Nga.</p>
+          </article>
+          <article class="info-card">
+            <span class="info-title">Cấu trúc thật</span>
+            <p>Hai bờ sông cộng với hai vùng đất trung tâm tạo thành 4 khối đất được nối bằng 7 cầu.</p>
+          </article>
+          <article class="info-card">
+            <span class="info-title">Ý nghĩa toán học</span>
+            <p>Bài toán được xem là cột mốc sớm của graph theory và là tiền đề quan trọng cho topology.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="visual-lab" id="model">
+        <div class="section-head reveal">
+          <p class="section-tag">02 / Mô hình hóa</p>
+          <h2>Từ bản đồ thành phố đến một đồ thị chỉ còn đỉnh và cạnh</h2>
+          <p class="section-intro">
+            Chỉ cần giữ lại quan hệ kết nối, toàn bộ bài toán có thể được phân tích bằng bậc của các đỉnh.
+          </p>
+        </div>
+
+        <div class="lab-shell reveal">
+          <div class="lab-controls" role="tablist" aria-label="Chế độ minh họa">
+            <button class="lab-toggle is-active" type="button" data-target="map" aria-pressed="true">
+              Sơ đồ khu vực
+            </button>
+            <button class="lab-toggle" type="button" data-target="graph" aria-pressed="false">
+              Đồ thị của Euler
+            </button>
+          </div>
+
+          <div class="lab-stage">
+            <figure class="lab-figure is-active" data-panel="map">
+              <img src="assets/images/bridges-map.svg" alt="Sơ đồ cách bảy cây cầu nối bốn vùng đất tại Königsberg">
+            </figure>
+            <figure class="lab-figure" data-panel="graph">
+              <img src="assets/images/euler-graph.svg" alt="Đồ thị hóa bài toán với bốn đỉnh có bậc lần lượt là 3, 5, 3, 3">
+            </figure>
+
+            <div class="lab-notes">
+              <article class="lab-copy is-active" data-copy="map">
+                <h3>Trong không gian thật</h3>
+                <p>
+                  Nếu nhìn trên bản đồ, bài toán dễ gây nhiễu vì mắt ta bị cuốn vào dòng sông, hình dạng
+                  đảo và hướng đi. Nhưng những chi tiết đó không quyết định việc có tồn tại hành trình hay không.
+                </p>
+              </article>
+
+              <article class="lab-copy" data-copy="graph">
+                <h3>Trong ngôn ngữ đồ thị</h3>
+                <p>
+                  Mỗi vùng đất được thay bằng một đỉnh, mỗi cây cầu là một cạnh. Khi đó, câu hỏi trở thành:
+                  đồ thị này có đường đi qua mỗi cạnh đúng một lần hay không?
+                </p>
+              </article>
+
+              <div class="equation-box">
+                <span class="equation-label">Bậc các đỉnh</span>
+                <strong>3, 5, 3, 3</strong>
+                <p>
+                  Một đồ thị liên thông chỉ có đường đi Euler khi có đúng 0 hoặc 2 đỉnh bậc lẻ. Trường hợp
+                  này có tới 4 đỉnh bậc lẻ, nên bài toán vô nghiệm.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="logic section-grid" id="logic">
+        <div class="section-copy reveal">
+          <p class="section-tag">03 / Kết luận</p>
+          <h2>Vì sao quy tắc “vào rồi phải ra” lại quyết định tất cả?</h2>
+          <p>
+            Trong một hành trình đi qua mỗi cạnh đúng một lần, mỗi khi bạn đi vào một vùng đất ở giữa
+            hành trình, bạn bắt buộc phải rời nó bằng một cây cầu khác. Điều đó khiến số cầu chạm vào
+            những điểm trung gian phải là số chẵn.
+          </p>
+          <p>
+            Vì một đường đi Euler chỉ có thể có tối đa hai đầu mút đặc biệt, nên đồ thị liên thông chỉ
+            được phép có 0 hoặc 2 đỉnh bậc lẻ. Hệ 7 cây cầu ở Königsberg có 4 đỉnh bậc lẻ, nên không thể
+            tồn tại hành trình mong muốn.
+          </p>
+        </div>
+
+        <div class="rule-grid reveal">
+          <article class="rule-card">
+            <span class="rule-index">01</span>
+            <h3>Đỉnh trung gian phải chẵn</h3>
+            <p>Mỗi lần ghé qua rồi rời đi sẽ dùng thành cặp hai cạnh.</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-index">02</span>
+            <h3>Tối đa hai đỉnh lẻ</h3>
+            <p>Chỉ điểm bắt đầu và điểm kết thúc mới có thể là ngoại lệ.</p>
+          </article>
+          <article class="rule-card">
+            <span class="rule-index">03</span>
+            <h3>Königsberg có bốn đỉnh lẻ</h3>
+            <p>Đó là lý do trực tiếp khiến bài toán không có lời giải.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="legacy" id="legacy">
+        <div class="section-head reveal">
+          <p class="section-tag">04 / Di sản</p>
+          <h2>Từ một câu đố đường phố đến ngôn ngữ của mạng lưới hiện đại</h2>
+        </div>
+
+        <div class="legacy-grid reveal">
+          <article class="legacy-card">
+            <h3>Khởi đầu nổi tiếng của graph theory</h3>
+            <p>
+              Bài toán này thường được xem là một trong những điểm xuất phát nổi tiếng nhất của graph theory,
+              nơi mạng lưới được mô tả bằng đỉnh và cạnh thay vì hình ảnh trực quan.
+            </p>
+          </article>
+          <article class="legacy-card">
+            <h3>Tiền đề cho topology</h3>
+            <p>
+              Ý tưởng “chỉ quan tâm đến vị trí tương đối và kết nối” là một bước rất gần với tinh thần
+              của topology sau này.
+            </p>
+          </article>
+          <article class="legacy-card">
+            <h3>Ứng dụng kéo dài tới hiện tại</h3>
+            <p>
+              Từ mạng máy tính, logistics, tối ưu tuyến đường đến khoa học dữ liệu, cách mô hình hóa của
+              Euler vẫn là nền tảng cho rất nhiều bài toán hiện đại.
+            </p>
+          </article>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="timeline-card">
+            <span class="timeline-year">1735</span>
+            <h3>Euler trình bày lời giải</h3>
+            <p>Britannica ghi nhận đây là năm Euler đưa ra lời giải cho bài toán 7 cây cầu.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-year">1735</span>
+            <h3>Bài được ghi là “written date”</h3>
+            <p>Euler Archive lưu tác phẩm này với mốc viết là năm 1735.</p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-year">1741</span>
+            <h3>Bài báo được in</h3>
+            <p>
+              Euler Archive ghi mốc xuất bản là năm 1741 với nhan đề <em>Solutio problematis ad geometriam situs pertinentis</em>.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="sources" id="sources">
+        <div class="section-head reveal">
+          <p class="section-tag">05 / Nguồn</p>
+          <h2>Nội dung đã được điều chỉnh theo nguồn bách khoa và tư liệu học thuật</h2>
+        </div>
+
+        <div class="source-list reveal">
+          <article class="source-card">
+            <h3>Britannica / Königsberg bridge problem</h3>
+            <p>
+              Dùng để xác nhận bối cảnh địa lý, cấu trúc 4 vùng đất - 7 cây cầu, các bậc đỉnh và kết luận
+              rằng không tồn tại đường đi qua mỗi cầu đúng một lần.
+            </p>
+            <a href="https://www.britannica.com/science/Konigsberg-bridge-problem" target="_blank" rel="noreferrer">
+              Mở nguồn
+            </a>
+          </article>
+          <article class="source-card">
+            <h3>Britannica / Graph theory</h3>
+            <p>
+              Dùng để đối chiếu vai trò lịch sử của lời giải năm 1735 đối với sự hình thành graph theory.
+            </p>
+            <a href="https://www.britannica.com/topic/graph-theory" target="_blank" rel="noreferrer">
+              Mở nguồn
+            </a>
+          </article>
+          <article class="source-card">
+            <h3>Euler Archive</h3>
+            <p>
+              Xác nhận nhan đề Latin, “written date” là 1735 và “published date” là 1741 cho tác phẩm của Euler.
+            </p>
+            <a href="https://scholarlycommons.pacific.edu/euler-works/53/" target="_blank" rel="noreferrer">
+              Mở nguồn
+            </a>
+          </article>
+          <article class="source-card">
+            <h3>Ghi chú dự án</h3>
+            <p>Phiên bản tóm tắt nguồn, cấu trúc file và các điểm đã chỉnh độ chính xác được lưu trong tài liệu nội bộ.</p>
+            <a href="docs/sources.md">Mở file nguồn nội bộ</a>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

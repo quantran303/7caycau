@@ -1,0 +1,53 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="water" x1="92" y1="66" x2="820" y2="552" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8FD8D1" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#2A628C" stop-opacity="0.14"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="620" rx="36" fill="#F8F3EA"/>
+  <path d="M78 154C140 94 255 97 336 145C386 175 432 219 471 216C533 212 562 115 640 109C716 103 786 165 822 230L822 530H78V154Z" fill="url(#water)"/>
+  <path d="M78 346C165 290 285 292 391 346C461 381 513 459 595 471C678 483 758 438 822 385" stroke="#5CA6B7" stroke-opacity="0.34" stroke-width="80" stroke-linecap="round"/>
+
+  <path d="M44 82H282C318 82 348 112 348 148V494C348 530 318 560 282 560H44V82Z" fill="#D9B886"/>
+  <path d="M350 118C350 81 380 51 417 51H503C540 51 570 81 570 118V220C570 257 540 287 503 287H417C380 287 350 257 350 220V118Z" fill="#E9CCA2"/>
+  <path d="M362 330C362 292 393 261 431 261H493C531 261 562 292 562 330V425C562 463 531 494 493 494H431C393 494 362 463 362 425V330Z" fill="#E1BE8D"/>
+  <path d="M620 80H846V560H620C584 560 554 530 554 494V146C554 110 584 80 620 80Z" fill="#D2AE78"/>
+
+  <g filter="url(#glow)" stroke="#FFF7E9" stroke-width="12" stroke-linecap="round">
+    <path d="M348 140H350"/>
+    <path d="M348 204H350"/>
+    <path d="M348 380H362"/>
+    <path d="M458 287V261"/>
+    <path d="M570 146H620"/>
+    <path d="M570 210H620"/>
+    <path d="M562 408H620"/>
+  </g>
+
+  <g fill="#17324A" font-family="Space Grotesk, sans-serif" font-size="22" font-weight="700">
+    <text x="123" y="122">Bờ bắc</text>
+    <text x="425" y="100">Kneiphof</text>
+    <text x="441" y="315">Lomse</text>
+    <text x="700" y="120">Bờ nam</text>
+  </g>
+
+  <g fill="#8C5B15" font-family="Space Grotesk, sans-serif" font-size="18" font-weight="700">
+    <text x="333" y="132">1</text>
+    <text x="333" y="196">2</text>
+    <text x="344" y="374">3</text>
+    <text x="468" y="280">4</text>
+    <text x="593" y="138">5</text>
+    <text x="593" y="204">6</text>
+    <text x="593" y="401">7</text>
+  </g>
+
+  <text x="42" y="42" fill="#B78131" font-family="Space Grotesk, sans-serif" font-size="20" letter-spacing="4">SƠ ĐỒ KHU VỰC KÖNIGSBERG (MINH HỌA)</text>
+</svg>
